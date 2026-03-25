@@ -1,0 +1,106 @@
+[
+  {
+    "task_id": "ego2web_001",
+    "video": {
+      "video_id": "ego4d_v001",
+      "video_path": null,
+      "duration_seconds": 30.0,
+      "num_frames": 900,
+      "clip_captions": [
+        {
+          "timestamp_start": 0.0,
+          "timestamp_end": 10.0,
+          "scene_description": "Person walks through a grocery store aisle, looking at snack products.",
+          "objects": ["snack bars", "shelf", "shopping cart"],
+          "actions": ["walking", "looking"]
+        },
+        {
+          "timestamp_start": 10.0,
+          "timestamp_end": 20.0,
+          "scene_description": "Person picks up a bag of Harvest Cheddar Sun Chips from the shelf.",
+          "objects": ["Harvest Cheddar Sun Chips", "hand"],
+          "actions": ["picking up", "examining"]
+        },
+        {
+          "timestamp_start": 20.0,
+          "timestamp_end": 30.0,
+          "scene_description": "Person places the Sun Chips bag into the cart and continues walking.",
+          "objects": ["Sun Chips bag", "shopping cart"],
+          "actions": ["placing", "walking"]
+        }
+      ]
+    },
+    "instruction": "On amazon.com, find the same snack as the fourth one picked up by the person in the video. And report the Calories per serving.",
+    "category": "e_commerce",
+    "target_website": "amazon.com",
+    "visual_cue_annotation": "The fourth snack picked up is Harvest Cheddar Sun Chips",
+    "keyframes": []
+  },
+  {
+    "task_id": "ego2web_002",
+    "video": {
+      "video_id": "ego4d_v002",
+      "video_path": null,
+      "duration_seconds": 45.0,
+      "num_frames": 1350,
+      "clip_captions": [
+        {
+          "timestamp_start": 0.0,
+          "timestamp_end": 15.0,
+          "scene_description": "Person in a gym performing stretching exercises on a yoga mat.",
+          "objects": ["yoga mat", "gym equipment", "water bottle"],
+          "actions": ["stretching", "exercising"]
+        },
+        {
+          "timestamp_start": 15.0,
+          "timestamp_end": 30.0,
+          "scene_description": "Person performs a set of push-ups followed by plank holds.",
+          "objects": ["yoga mat", "person"],
+          "actions": ["push-ups", "plank"]
+        },
+        {
+          "timestamp_start": 30.0,
+          "timestamp_end": 45.0,
+          "scene_description": "Person performs squats with proper form near a mirror.",
+          "objects": ["mirror", "gym floor"],
+          "actions": ["squats"]
+        }
+      ]
+    },
+    "instruction": "Please find on YouTube an instructional video for the second exercise that the person is doing in the video.",
+    "category": "media_retrieval",
+    "target_website": "youtube.com",
+    "visual_cue_annotation": "The second exercise is push-ups",
+    "keyframes": []
+  },
+  {
+    "task_id": "ego2web_003",
+    "video": {
+      "video_id": "ego4d_v003",
+      "video_path": null,
+      "duration_seconds": 20.0,
+      "num_frames": 600,
+      "clip_captions": [
+        {
+          "timestamp_start": 0.0,
+          "timestamp_end": 10.0,
+          "scene_description": "Person walks past parked cars on a street, a BMW 3 Series is visible.",
+          "objects": ["BMW 3 Series", "street", "parked cars"],
+          "actions": ["walking"]
+        },
+        {
+          "timestamp_start": 10.0,
+          "timestamp_end": 20.0,
+          "scene_description": "Person continues walking, looking at the BMW logo on the car.",
+          "objects": ["BMW logo", "car hood"],
+          "actions": ["looking"]
+        }
+      ]
+    },
+    "instruction": "Please look up on Wikipedia the founder information of the brand of the car that I passed by, and report the founder's name and the year of the brand founded.",
+    "category": "knowledge_lookup",
+    "target_website": "wikipedia.org",
+    "visual_cue_annotation": "The car brand is BMW",
+    "keyframes": []
+  }
+]
